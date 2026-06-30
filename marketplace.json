@@ -2,7 +2,7 @@
   "label": "Chrome UX Block",
   "category_label": "Models",
   "branding": {
-    "image_uri": "https://marketplace-api.looker.com/block-icons/chrome-ux-block.png",
+    "image_uri": "https://static-a.cdn.looker.app/marketplace/block-icons/chrome-ux-block.png",
     "tagline": "Unlock dynamic web performance insights with CrUX data in Looker."
   },
   "constants": {
